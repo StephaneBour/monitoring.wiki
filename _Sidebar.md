@@ -1,6 +1,6 @@
 * [Home](Home)
 * **Connections**
-  * [Elasticsearch](Connections/Elasticsearch)
+  * [Elasticsearch](Elasticsearch)
   * MySQL
 * **Conditions**
   * Count
