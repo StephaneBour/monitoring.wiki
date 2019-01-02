@@ -3,7 +3,7 @@
   * [Elasticsearch](Elasticsearch)
   * MySQL
 * **Conditions**
-  * Count
+  * [Count](Count)
 * **Alerts**
   * Mails
   * Slack

@@ -2,7 +2,7 @@
 
 ## Configuration
 
-In your .env file, you can edit :
+In your `.env` file, you can edit :
 
 |variable|default|description|
 |---|---|---|
@@ -26,3 +26,10 @@ In your .env file, you can edit :
 |AWS_REGION|''|your AWS region|
 |AWS_ACCESS_KEY_ID|''|your AWS access key|
 |AWS_SECRET_ACCESS_KEY|''|your AWS secret key|
+
+## Mode
+
+|type|available|description|
+|---|---|---|
+|count|✓|Execute a "count" query and return the result|
+|aggregations|✕|Execute an "aggregations" query and return the buckets|
