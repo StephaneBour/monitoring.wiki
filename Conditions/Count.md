@@ -9,7 +9,7 @@ Greater than
 In your check configuration :
 ```php
     ...
-    'condition' => [
+    'conditions' => [
         'count' => [
             'gt' => 10,
         ],
@@ -32,7 +32,7 @@ Greater than or equal
 In your check configuration :
 ```php
     ...
-    'condition' => [
+    'conditions' => [
         'count' => [
             'gte' => 10,
         ],
@@ -55,7 +55,7 @@ Lower than
 In your check configuration :
 ```php
     ...
-    'condition' => [
+    'conditions' => [
         'count' => [
             'lt' => 10,
         ],
@@ -78,7 +78,7 @@ Lower than or equal
 In your check configuration :
 ```php
     ...
-    'condition' => [
+    'conditions' => [
         'count' => [
             'lt' => 10,
         ],
@@ -101,7 +101,7 @@ Equal
 In your check configuration :
 ```php
     ...
-    'condition' => [
+    'conditions' => [
         'count' => [
             'equal' => 10,
         ],
@@ -125,7 +125,7 @@ Between min and max
 In your check configuration :
 ```php
     ...
-    'condition' => [
+    'conditions' => [
         'count' => [
             'range' => [
                 'min' => 10,

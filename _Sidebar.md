@@ -4,6 +4,7 @@
   * MySQL
 * **Conditions**
   * [Count](Count)
+  * [Parse](Parse)
 * **Alerts**
   * Mails
   * Slack
