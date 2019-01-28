@@ -1,10 +1,17 @@
 * [Home](Home)
 * **Connections**
   * [Elasticsearch](Elasticsearch)
-  * MySQL
+  * [FTPS](FTPS)
+  * [IMAP](IMAP)
+  * [MySQL](MySQL)
+  * [SSL](SSL)
 * **Conditions**
+  * [Aggregat](Aggregat)
+  * [Boolean](Boolean)
   * [Count](Count)
+  * [Date](Date)
   * [Parse](Parse)
+  * [Relative](Relative)
 * **Alerts**
-  * Mails
-  * Slack
+  * [Mails](Mails)
+  * [Slack](Slack)

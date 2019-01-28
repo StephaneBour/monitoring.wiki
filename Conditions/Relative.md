@@ -1,0 +1,6 @@
+# Conditions
+## Relative
+
+### Functions
+
+* #### fromRecord

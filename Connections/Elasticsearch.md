@@ -1,6 +1,7 @@
-# Elasticsearch
+# Connections
+## Elasticsearch
 
-## Configuration
+### Configuration
 
 In your `.env` file, you can edit :
 
