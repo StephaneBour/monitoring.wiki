@@ -1,0 +1,6 @@
+# Connections
+## MySQL
+
+### Functions
+
+* #### canConnect
